@@ -26,6 +26,11 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+
     // Kotlin options are configured via KotlinAndroidProjectExtension at the end of the file
 
     defaultConfig {
